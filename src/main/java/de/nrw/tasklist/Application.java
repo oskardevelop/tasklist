@@ -1,4 +1,4 @@
-package com.example;
+package de.nrw.tasklist;
 
 import com.vaadin.flow.component.dependency.StyleSheet;
 import com.vaadin.flow.component.page.AppShellConfigurator;

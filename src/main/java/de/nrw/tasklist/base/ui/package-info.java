@@ -1,4 +1,4 @@
 @NullMarked
-package com.example.base.ui;
+package de.nrw.tasklist.base.ui;
 
 import org.jspecify.annotations.NullMarked;

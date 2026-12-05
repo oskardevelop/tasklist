@@ -1,4 +1,4 @@
-package com.example.examplefeature;
+package de.nrw.tasklist.examplefeature;
 
 import org.jspecify.annotations.Nullable;
 import org.springframework.data.domain.Pageable;

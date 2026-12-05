@@ -1,4 +1,4 @@
-package com.example.examplefeature;
+package de.nrw.tasklist.examplefeature;
 
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Slice;

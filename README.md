@@ -40,7 +40,7 @@ This is what makes the edit-and-see-it loop feel instant — and it's required f
 
 Your app lists tasks. Let's make a row do something when you click it.
 
-**1. Add a click listener (by hand).** In `src/main/java/com/example/examplefeature/ui/TaskListView.java`, add this after the `taskGrid.addColumn(...)` block:
+**1. Add a click listener (by hand).** In `src/main/java/de/nrw/tasklist/examplefeature/ui/TaskListView.java`, add this after the `taskGrid.addColumn(...)` block:
 
 ```java
 taskGrid.addItemClickListener(event ->

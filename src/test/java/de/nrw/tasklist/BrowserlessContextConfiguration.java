@@ -1,4 +1,4 @@
-package com.example;
+package de.nrw.tasklist;
 
 import com.vaadin.browserless.BrowserlessApplicationContext;
 import com.vaadin.browserless.SpringBrowserlessApplicationContext;

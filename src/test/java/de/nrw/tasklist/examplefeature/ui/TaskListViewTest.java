@@ -1,7 +1,7 @@
-package com.example.examplefeature.ui;
+package de.nrw.tasklist.examplefeature.ui;
 
-import com.example.examplefeature.Task;
-import com.example.examplefeature.TaskService;
+import de.nrw.tasklist.examplefeature.Task;
+import de.nrw.tasklist.examplefeature.TaskService;
 import com.vaadin.browserless.BrowserlessApplicationContext;
 import com.vaadin.browserless.BrowserlessUIContext;
 import org.junit.jupiter.api.AfterEach;

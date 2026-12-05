@@ -1,4 +1,4 @@
-package com.example.examplefeature;
+package de.nrw.tasklist.examplefeature;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

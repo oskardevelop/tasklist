@@ -1,8 +1,8 @@
-package com.example.examplefeature.ui;
+package de.nrw.tasklist.examplefeature.ui;
 
-import com.example.base.ui.ViewTitle;
-import com.example.examplefeature.Task;
-import com.example.examplefeature.TaskService;
+import de.nrw.tasklist.base.ui.ViewTitle;
+import de.nrw.tasklist.examplefeature.Task;
+import de.nrw.tasklist.examplefeature.TaskService;
 import com.vaadin.flow.component.button.Button;
 import com.vaadin.flow.component.button.ButtonVariant;
 import com.vaadin.flow.component.datepicker.DatePicker;
